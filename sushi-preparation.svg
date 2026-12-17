@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#172522"/>
+      <stop offset=".62" stop-color="#30372e"/>
+      <stop offset="1" stop-color="#171916"/>
+    </linearGradient>
+    <linearGradient id="counter" x2="0" y2="1">
+      <stop stop-color="#68472e"/>
+      <stop offset=".14" stop-color="#3c2b21"/>
+      <stop offset="1" stop-color="#211c19"/>
+    </linearGradient>
+    <linearGradient id="board" x2="0" y2="1">
+      <stop stop-color="#bd9160"/>
+      <stop offset="1" stop-color="#785438"/>
+    </linearGradient>
+    <linearGradient id="sleeve" x2="1" y2="1">
+      <stop stop-color="#e8e1d3"/>
+      <stop offset="1" stop-color="#9ca69b"/>
+    </linearGradient>
+    <linearGradient id="salmon" x2=".8" y2="1">
+      <stop stop-color="#f3a47e"/>
+      <stop offset="1" stop-color="#bd5c48"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#e9b766" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#e9b766" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wood" width="160" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 10h160M18 29h120" stroke="#e1ae70" stroke-opacity=".13" stroke-width="2"/>
+    </pattern>
+    <pattern id="rice" width="28" height="25" patternUnits="userSpaceOnUse">
+      <ellipse cx="7" cy="8" rx="4" ry="2.8" fill="#f3eee0"/>
+      <ellipse cx="20" cy="18" rx="4" ry="2.8" fill="#ddd8ca"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <style>
+    .light { animation: glow 5s ease-in-out infinite alternate; }
+    .chef-left { transform-box: fill-box; transform-origin: 100% 100%; animation: leftHand 6s ease-in-out infinite; }
+    .chef-right { transform-box: fill-box; transform-origin: 0 100%; animation: rightHand 6s ease-in-out infinite; }
+    .knife { transform-box: fill-box; transform-origin: 50% 80%; animation: chop 1.7s ease-in-out infinite; }
+    .salmon-piece { transform-box: fill-box; transform-origin: center; animation: placeFish 6s ease-in-out infinite; }
+    .roll-piece { transform-box: fill-box; transform-origin: center; animation: settle 6s ease-in-out infinite; }
+    .steam { animation: steam 3.8s ease-out infinite; }
+    .steam.delay { animation-delay: -1.7s; }
+    .sparkle { animation: glint 2.8s ease-in-out infinite alternate; }
+    @keyframes glow { to { opacity: .48; } }
+    @keyframes leftHand {
+      0%, 15%, 72%, 100% { transform: translate(0,0) rotate(0); }
+      32%, 53% { transform: translate(36px,26px) rotate(-5deg); }
+    }
+    @keyframes rightHand {
+      0%, 18%, 72%, 100% { transform: translate(0,0) rotate(0); }
+      34%, 55% { transform: translate(-31px,24px) rotate(5deg); }
+    }
+    @keyframes chop {
+      0%, 14%, 100% { transform: rotate(-2deg) translateY(0); }
+      24%, 35%, 46%, 57% { transform: rotate(4deg) translateY(18px); }
+      29%, 40%, 51%, 62% { transform: rotate(-2deg) translateY(0); }
+    }
+    @keyframes placeFish {
+      0%, 20% { transform: translate(85px,-22px) rotate(-9deg); opacity: .15; }
+      37%, 68% { transform: translate(0,0) rotate(0); opacity: 1; }
+      80%, 100% { transform: translate(-7px,4px) rotate(2deg); opacity: .92; }
+    }
+    @keyframes settle {
+      0%, 47% { transform: translateY(28px) scale(.8); opacity: 0; }
+      62%, 78% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-2px) scale(1.02); opacity: 1; }
+    }
+    @keyframes steam {
+      0% { opacity: 0; transform: translateY(14px); }
+      30% { opacity: .7; }
+      100% { opacity: 0; transform: translateY(-40px); }
+    }
+    @keyframes glint { to { opacity: .2; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+  <rect width="1600" height="900" fill="url(#room)"/>
+  <ellipse class="light" cx="1130" cy="170" rx="480" ry="300" fill="url(#lamp)" opacity=".8"/>
+  <g opacity=".23">
+    <path d="M0 120h1600M0 155h1600" stroke="#d4b481" stroke-width="2"/>
+    <path d="M180 0v300M540 0v300M1060 0v300M1410 0v300" stroke="#111a17" stroke-width="14"/>
+    <path d="M80 260h360M1180 250h340" stroke="#e8d0a6" stroke-opacity=".32" stroke-width="4"/>
+  </g>
+  <g opacity=".45">
+    <circle cx="210" cy="220" r="52" fill="#d89c54" opacity=".18" filter="url(#soft)"/>
+    <circle cx="1330" cy="190" r="70" fill="#d89c54" opacity=".2" filter="url(#soft)"/>
+    <path d="M106 290h260M1230 278h260" stroke="#d29b5c" stroke-opacity=".28" stroke-width="4"/>
+  </g>
+  <path d="M0 560h1600v340H0z" fill="url(#counter)"/>
+  <path d="M0 575h1600v325H0z" fill="url(#wood)" opacity=".85"/>
+  <path d="M0 570h1600" stroke="#d3a16b" stroke-opacity=".35" stroke-width="5"/>
+  <ellipse cx="830" cy="750" rx="490" ry="104" fill="#080b09" opacity=".5"/>
+  <g>
+    <rect x="398" y="286" width="800" height="434" rx="42" fill="#171513" opacity=".42"/>
+    <rect x="376" y="264" width="800" height="434" rx="42" fill="url(#board)" stroke="#d8ae7c" stroke-opacity=".55" stroke-width="5"/>
+    <path d="M414 314c160 28 448 24 730-1M413 636c181-20 518-26 727 5" stroke="#efd0a0" stroke-opacity=".17" stroke-width="4"/>
+    <rect x="475" y="324" width="600" height="300" rx="15" fill="#123d31"/>
+    <path d="M500 347h548M500 385h548M500 423h548M500 461h548M500 499h548M500 537h548M500 575h548" stroke="#a8c4a0" stroke-opacity=".18" stroke-width="5"/>
+    <path d="M516 342v262M562 342v262M608 342v262M654 342v262M700 342v262M746 342v262M792 342v262M838 342v262M884 342v262M930 342v262M976 342v262M1022 342v262" stroke="#b8d0ac" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+  <g class="steam" stroke="#e7dfc9" stroke-opacity=".66" stroke-width="7" stroke-linecap="round">
+    <path d="M1278 386c-22-25 23-39 0-67s22-39 1-65"/>
+    <path d="M1320 387c-20-24 20-37 0-63s19-37 0-61"/>
+  </g>
+  <g class="steam delay" stroke="#e7dfc9" stroke-opacity=".58" stroke-width="6" stroke-linecap="round">
+    <path d="M1245 388c-18-22 19-33 0-55s18-34 0-56"/>
+  </g>
+  <g>
+    <ellipse cx="1320" cy="518" rx="112" ry="64" fill="#161715"/>
+    <ellipse cx="1320" cy="505" rx="112" ry="64" fill="#d7d0bc"/>
+    <ellipse cx="1320" cy="496" rx="83" ry="44" fill="#f1eadb"/>
+    <ellipse cx="1320" cy="496" rx="73" ry="35" fill="url(#rice)"/>
+    <path d="M1250 502c42 17 96 17 140-3" stroke="#e4a95c" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g class="chef-left">
+    <path d="M-20 162c135 8 268 38 379 99l141 78-96 149-178-85C123 354 50 337-20 337z" fill="url(#sleeve)"/>
+    <path d="M406 329c46-9 90 9 111 42l30 49c9 16 1 36-17 42-16 5-33-2-42-17l-15-23 23 43c9 17 2 37-15 44-16 6-34-1-42-17l-28-50 13 40c5 17-4 34-21 39-16 5-32-3-37-19l-26-82c-10-30 20-53 66-91z" fill="#dcae86"/>
+    <path d="M414 353c30-18 54-17 68-4M443 376c28-14 50-11 65 4" stroke="#f0c4a0" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g class="chef-right">
+    <path d="M1620 154c-125 14-252 51-354 113l-136 82 96 144 168-88c95-50 168-72 226-70z" fill="url(#sleeve)"/>
+    <path d="M1176 344c-44-11-89 6-113 38l-34 46c-11 15-4 35 13 43 15 7 33 0 43-14l17-22-26 42c-11 16-5 37 11 44s34 0 43-15l31-47-15 39c-7 16 1 34 18 40 15 6 32-1 39-17l31-80c12-29-16-54-58-97z" fill="#dcae86"/>
+    <path d="M1159 362c-29-19-53-20-68-8M1133 387c-27-15-49-14-65 0" stroke="#f0c4a0" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g class="knife">
+    <path d="M672 282l221 104-18 37-220-105z" fill="#d8ded8"/>
+    <path d="M654 273l51 24-19 39-51-24z" fill="#49352a"/>
+    <path d="M673 293l205 97" stroke="#fff" stroke-opacity=".55" stroke-width="5"/>
+  </g>
+  <g class="salmon-piece">
+    <path d="M697 432c73-46 172-58 275-20l-23 68c-99-27-161-19-232 20z" fill="url(#salmon)" stroke="#f7c09a" stroke-width="5"/>
+    <path d="M730 435c53-18 103-19 155-8M757 468c54-21 102-23 164-12" stroke="#ffe0bd" stroke-opacity=".72" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g class="roll-piece">
+    <g transform="translate(845 527)">
+      <circle r="51" fill="#123c30" stroke="#e6d5aa" stroke-width="7"/>
+      <circle r="39" fill="url(#rice)"/>
+      <circle r="19" fill="#f09b6d"/>
+      <circle cx="9" cy="-4" r="10" fill="#f5d477"/>
+      <circle cx="-11" cy="8" r="8" fill="#72a66a"/>
+    </g>
+    <g transform="translate(951 535) scale(.9)">
+      <circle r="51" fill="#123c30" stroke="#e6d5aa" stroke-width="7"/>
+      <circle r="39" fill="url(#rice)"/>
+      <circle r="19" fill="#f09b6d"/>
+      <circle cx="9" cy="-4" r="10" fill="#f5d477"/>
+      <circle cx="-11" cy="8" r="8" fill="#72a66a"/>
+    </g>
+  </g>
+  <g class="sparkle" fill="#f3d28f">
+    <circle cx="571" cy="552" r="5"/>
+    <circle cx="1018" cy="474" r="4"/>
+    <circle cx="760" cy="594" r="4"/>
+    <circle cx="1105" cy="350" r="5"/>
+  </g>
+  <rect width="1600" height="900" fill="#07110e" opacity=".13"/>
+</svg>

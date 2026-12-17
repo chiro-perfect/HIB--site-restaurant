@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr" data-motion="off">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>HIB – Gestion du restaurant</title>
+    <link rel="icon" href="data:," />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="r-c">
+    <div id="cv"></div>
+    <div id="app"></div>
+    <div id="ts"></div>
+    <!-- Ces fichiers partagent l'état global : conserver cet ordre de chargement. -->
+    <script src="scripts/app-donnees.js"></script>
+    <script src="scripts/app-utilitaires.js"></script>
+    <script src="scripts/app-client.js"></script>
+    <script src="scripts/app-gerant.js"></script>
+    <script src="scripts/app-direction.js"></script>
+    <script src="scripts/app-affichage.js"></script>
+    <script src="scripts/app-actions-connexion.js"></script>
+    <script src="scripts/app-actions-client.js"></script>
+    <script src="scripts/app-actions-service.js"></script>
+    <script src="scripts/app-actions-equipe.js"></script>
+    <script src="scripts/app-actions-gestion.js"></script>
+    <script src="scripts/app-evenements.js"></script>
+    <script src="scripts/app-demarrage.js"></script>
+  </body>
+</html>
