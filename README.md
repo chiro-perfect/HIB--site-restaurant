@@ -3,6 +3,8 @@
 Application complète avec espaces client, gérant et direction. Les opérations
 sont enregistrées dans la base SQLite locale.
 
+![Aperçu de l’application HIB](assets/hib-restaurant-preview.png)
+
 ## Version portable
 
 Télécharger [HIB-Complet-Portable.zip](dist/HIB-Complet-Portable.zip), le

@@ -183,7 +183,6 @@ const publicPages = new Set([
   "/direction.html",
   "/styles.css",
   "/hib-logo.svg",
-  "/sushi-preparation.svg",
   "/sushi-preparation-landscape.mp4",
 ]);
 const mimeTypes = {

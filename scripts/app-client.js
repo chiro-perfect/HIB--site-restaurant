@@ -5,7 +5,7 @@ function afficherConnexion() {
 
   document.body.className = "r-c";
   $("#app").innerHTML =
-    `<div id="lg" class="${modeInscription ? "register-mode" : ""}"><video class="welcome-backdrop" autoplay muted loop playsinline poster="sushi-preparation.svg" aria-hidden="true"><source src="sushi-preparation-landscape.mp4" type="video/mp4"></video><div class="welcome-vignette" aria-hidden="true"></div><div class="auth-shell"><div class="auth-brand"><h1>HIB</h1></div><div class="rule"></div>
+    `<div id="lg" class="${modeInscription ? "register-mode" : ""}"><video class="welcome-backdrop" autoplay muted loop playsinline poster="hib-logo.svg" aria-hidden="true"><source src="sushi-preparation-landscape.mp4" type="video/mp4"></video><div class="welcome-vignette" aria-hidden="true"></div><div class="auth-shell"><div class="auth-brand"><h1>HIB</h1></div><div class="rule"></div>
 <p class="auth-welcome late">Bienvenue chez votre restaurant HIB</p>
 <p class="auth-tagline late">Table gastronomique · Casablanca</p>
 <div class="late">${
